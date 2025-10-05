@@ -1,0 +1,23 @@
+{
+  "name": "exercice-1-api",
+  "version": "1.0.0",
+  "description": "API de collecte d'avis - Exercice CBX Group - Martin Chanboung",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "author": "Martin Chanboung",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "supertest": "^6.4.0",
+    "nodemon": "^2.0.22"
+  }
+}
