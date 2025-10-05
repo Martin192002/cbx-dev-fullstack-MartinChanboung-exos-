@@ -4,7 +4,7 @@ Bonjour,
 
 Veuillez trouver le lien vers mon dépôt public contenant mes réponses aux exercices techniques pour le poste de Stagiaire Développeur Full Stack AI chez CBX Group :
 
-<URL_DU_REPO>
+🔗 https://github.com/Martin192002/cbx-dev-fullstack-MartinChanboung-exos-
 
 Le dépôt contient :
 - API Node.js (Express) avec endpoints POST/GET et tests unitaires Jest.
